@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Zapis na Spa 3h - PITBOX</title>
+    <link rel="stylesheet" href="css/styl.css">
+</head>
+<body>
+    <div class="strona">
+        <header class="naglowek">
+            <a class="logo" href="index.html">PITBOX</a>
+            <p>Społeczność simracingowa</p>
+        </header>
+
+        <nav class="nawigacja" aria-label="Główna nawigacja">
+            <a href="index.html">Sesje</a>
+            <a href="wydarzenie.html">Szczegóły sesji</a>
+            <a href="zapis.html" aria-current="page">Zapisy</a>
+        </nav>
+
+        <section class="intro">
+            <p class="nadtytul">Formularz zgłoszeniowy</p>
+            <h1>Zapisz się na Spa 3h</h1>
+            <p>Uzupełnij dane, aby zgłosić chęć udziału w sesji Spa 3h.</p>
+        </section>
+
+        <main class="uklad-formularza">
+            <section class="tresc">
+                <form class="formularz" action="zapis.html" method="get">
+                    <fieldset>
+                        <legend>Dane kierowcy</legend>
+                        <div class="pole">
+                            <label for="nick">Nick / nazwa kierowcy</label>
+                            <input type="text" id="nick" name="nick" required maxlength="24">
+                        </div>
+                        <div class="pole">
+                            <label for="email">Adres e-mail</label>
+                            <input type="email" id="email" name="email" required>
+                        </div>
+                    </fieldset>
+
+                    <fieldset>
+                        <legend>Wybrana sesja</legend>
+                        <p class="wybrana-sesja"><strong>Spa 3h – liga wieczorna</strong></p>
+                        <p>21 listopada 2026, godz. 19:00 · Tor Spa-Francorchamps</p>
+                        <input type="hidden" name="sesja" value="spa">
+                        <div class="pole">
+                            <label for="symulator">Symulator</label>
+                            <input type="text" id="symulator" value="Assetto Corsa Competizione" disabled>
+                            <input type="hidden" name="symulator" value="Assetto Corsa Competizione">
+                            <p class="opis-pola">Symulator jest przypisany do wybranego wydarzenia i nie można go zmienić.</p>
+                        </div>
+                    </fieldset>
+
+                    <fieldset>
+                        <legend>Sprzęt i doświadczenie</legend>
+                        <p class="opis-pola">To wydarzenie jest przeznaczone dla kierowców średniozaawansowanych. Wymagana jest kierownica z pedałami.</p>
+                        <div class="opcja opcja-wylaczona">
+                            <input type="radio" id="pad" name="sprzet" value="pad" disabled>
+                            <label for="pad">Pad – niedostępny w tej sesji</label>
+                        </div>
+                        <div class="opcja">
+                            <input type="radio" id="kierownica" name="sprzet" value="kierownica" checked required>
+                            <label for="kierownica">Kierownica z pedałami</label>
+                        </div>
+                        <p class="etykieta-grupy">Poziom zaawansowania</p>
+                        <div class="opcja opcja-wylaczona">
+                            <input type="radio" id="poczatkujacy" name="poziom" value="poczatkujacy" disabled>
+                            <label for="poczatkujacy">Początkujący – niedostępny w tej sesji</label>
+                        </div>
+                        <div class="opcja">
+                            <input type="radio" id="sredniozaawansowany" name="poziom" value="sredniozaawansowany" required>
+                            <label for="sredniozaawansowany">Średniozaawansowany</label>
+                        </div>
+                        <div class="opcja">
+                            <input type="radio" id="zaawansowany" name="poziom" value="zaawansowany">
+                            <label for="zaawansowany">Zaawansowany</label>
+                        </div>
+                    </fieldset>
+
+                    <fieldset>
+                        <legend>Dodatkowe informacje</legend>
+                        <div class="pole">
+                            <label for="uwagi">Wiadomość do organizatora</label>
+                            <textarea id="uwagi" name="uwagi" rows="5"></textarea>
+                        </div>
+                        <div class="opcja">
+                            <input type="checkbox" id="zasady" name="zasady" required>
+                            <label for="zasady">Akceptuję zasady udziału w wydarzeniu.</label>
+                        </div>
+                    </fieldset>
+
+                    <div class="formularz-akcje">
+                        <button class="przycisk" type="submit">Wyślij zgłoszenie</button>
+                        <a href="wydarzenie.html">Wróć do szczegółów sesji</a>
+                    </div>
+                </form>
+            </section>
+
+            <aside class="panel-boczny">
+                <section class="ramka">
+                    <h2>Wybrana sesja</h2>
+                    <p><strong>Spa 3h – liga wieczorna</strong></p>
+                    <p>21 listopada 2026, godz. 19:00</p>
+                    <p>Tor Spa-Francorchamps</p>
+                    <p>Assetto Corsa Competizione</p>
+                </section>
+                <section class="ramka">
+                    <h2>Co dalej?</h2>
+                    <ol>
+                        <li>Wypełnij formularz.</li>
+                        <li>Sprawdź poprawność danych.</li>
+                        <li>Wyślij zgłoszenie.</li>
+                        <li>Przed wydarzeniem sprawdź informacje od organizatora.</li>
+                    </ol>
+                </section>
+                <section class="ramka">
+                    <h2>Ważne</h2>
+                    <p>To jest wersja demonstracyjna formularza. Zgłoszenia nie są jeszcze zapisywane na serwerze.</p>
+                </section>
+            </aside>
+        </main>
+
+        <footer class="stopka">
+            <p>PITBOX · projekt · Techniki WWW</p>
+            <p>Dane wydarzeń są przykładowe.</p>
+        </footer>
+    </div>
+</body>
+</html>

@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>PITBOX - sesje simracingowe</title>
+    <link rel="stylesheet" href="css/styl.css">
+</head>
+<body>
+    <div class="strona">
+        <header class="naglowek">
+            <a class="logo" href="index.html">PITBOX</a>
+            <p>Społeczność simracingowa</p>
+        </header>
+
+        <nav class="nawigacja" aria-label="Główna nawigacja">
+            <a href="index.html" aria-current="page">Sesje</a>
+            <a href="wydarzenie.html">Szczegóły sesji</a>
+            <a href="zapis.html">Zapisy</a>
+        </nav>
+
+        <section class="intro">
+            <p class="nadtytul">Witaj w PITBOX</p>
+            <h1>Znajdź swoją kolejną sesję</h1>
+            <p>Wspólne treningi, wyścigi i spotkania dla osób, które lubią simracing.</p>
+        </section>
+
+        <main class="uklad-listy">
+            <section class="glowna">
+                <form class="filtry" action="index.html" method="get">
+                    <h2>Znajdź wydarzenie</h2>
+                    <div class="filtry-pola">
+                        <div class="pole">
+                            <label for="szukaj">Nazwa lub tor</label>
+                            <input type="search" id="szukaj" name="szukaj">
+                        </div>
+                        <div class="pole">
+                            <label for="typ">Rodzaj sesji</label>
+                            <select id="typ" name="typ">
+                                <option value="">Wszystkie</option>
+                                <option>Wyścig</option>
+                                <option>Trening</option>
+                                <option>Szkolenie</option>
+                            </select>
+                        </div>
+                        <button class="przycisk" type="submit">Szukaj</button>
+                    </div>
+                </form>
+
+                <section class="wydarzenia">
+                    <h2>Nadchodzące sesje</h2>
+                    <div class="karty">
+                        <article class="karta">
+                            <p class="data">21 listopada 2026 · 19:00</p>
+                            <h3><a href="wydarzenie.html">Spa 3h – liga wieczorna</a></h3>
+                            <p>Wieczorny wyścig GT3 na torze Spa-Francorchamps. Wydarzenie dla kierowców średniozaawansowanych.</p>
+                            <dl class="dane">
+                                <dt>Symulator</dt><dd>ACC</dd>
+                                <dt>Tor</dt><dd>Spa-Francorchamps</dd>
+                                <dt>Miejsca</dt><dd>16 / 20</dd>
+                            </dl>
+                            <p class="status">4 wolne miejsca</p>
+                            <a class="link-dalej" href="wydarzenie.html">Zobacz szczegóły</a>
+                        </article>
+
+                        <article class="karta">
+                            <p class="data">26 listopada 2026 · 20:00</p>
+                            <h3><a href="wydarzenie.html">Nocny Nordschleife</a></h3>
+                            <p>Spokojny trening na wymagającym torze. Można dołączyć także z padem.</p>
+                            <dl class="dane">
+                                <dt>Symulator</dt><dd>Assetto Corsa</dd>
+                                <dt>Tor</dt><dd>Nordschleife</dd>
+                                <dt>Miejsca</dt><dd>8 / 16</dd>
+                            </dl>
+                            <p class="status">8 wolnych miejsc</p>
+                            <a class="link-dalej" href="wydarzenie.html">Zobacz szczegóły</a>
+                        </article>
+
+                        <article class="karta">
+                            <p class="data">28 listopada 2026 · 18:30</p>
+                            <h3><a href="wydarzenie.html">Monza Sprint</a></h3>
+                            <p>Krótki format wyścigu dla początkujących. Przed startem odbędzie się krótka odprawa.</p>
+                            <dl class="dane">
+                                <dt>Symulator</dt><dd>ACC</dd>
+                                <dt>Tor</dt><dd>Monza</dd>
+                                <dt>Miejsca</dt><dd>20 / 20</dd>
+                            </dl>
+                            <p class="status status-pelny">Brak wolnych miejsc</p>
+                            <a class="link-dalej" href="wydarzenie.html">Zobacz szczegóły</a>
+                        </article>
+
+                        <article class="karta">
+                            <p class="data">7 grudnia 2026 · 19:00</p>
+                            <h3><a href="wydarzenie.html">Szkolenie: linia i hamowanie</a></h3>
+                            <p>Spotkanie treningowe poświęcone poprawnej linii jazdy i punktom hamowania.</p>
+                            <dl class="dane">
+                                <dt>Symulator</dt><dd>iRacing</dd>
+                                <dt>Tor</dt><dd>Oulton Park</dd>
+                                <dt>Miejsca</dt><dd>5 / 12</dd>
+                            </dl>
+                            <p class="status">7 wolnych miejsc</p>
+                            <a class="link-dalej" href="wydarzenie.html">Zobacz szczegóły</a>
+                        </article>
+                    </div>
+                </section>
+            </section>
+
+            <aside class="panel-boczny">
+                <section class="ramka">
+                    <h2>O PITBOX</h2>
+                    <p>PITBOX łączy osoby zainteresowane wirtualnymi wyścigami, treningiem i wspólną rywalizacją.</p>
+                </section>
+                <section class="ramka">
+                    <h2>Jak dołączyć?</h2>
+                    <p>Wybierz wydarzenie, przeczytaj zasady i wypełnij formularz zgłoszeniowy.</p>
+                    <a class="przycisk" href="zapis.html">Przejdź do zapisów</a>
+                </section>
+                <section class="ramka">
+                    <h2>Zasady społeczności</h2>
+                    <ol>
+                        <li>Szanuj pozostałych kierowców.</li>
+                        <li>Unikaj celowych kolizji i niebezpiecznych manewrów.</li>
+                        <li>Pamiętaj, że najważniejsza jest dobra zabawa.</li>
+                    </ol>
+                </section>
+            </aside>
+        </main>
+
+        <footer class="stopka">
+            <p>PITBOX · projekt · Techniki WWW</p>
+            <p>Dane wydarzeń są przykładowe.</p>
+        </footer>
+    </div>
+</body>
+</html>

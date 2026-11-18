@@ -1,0 +1,433 @@
+:root {
+    --tlo: #15191d;
+    --panel: #20272d;
+    --panel-jasny: #28323a;
+    --tekst: #edf1f3;
+    --tekst-szary: #aeb9c1;
+    --linia: #3c4851;
+    --akcent: #e47743;
+    --akcent-hover: #f08a55;
+}
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    padding: 1rem;
+    background: var(--tlo);
+    color: var(--tekst);
+    font-family: Arial, Helvetica, sans-serif;
+    line-height: 1.5;
+}
+
+.strona {
+    max-width: 1200px;
+    margin: 0 auto;
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 1rem;
+}
+
+.naglowek,
+.nawigacja,
+.intro,
+.filtry,
+.wydarzenia,
+.karta,
+.ramka,
+.tresc,
+.stopka {
+    background: var(--panel);
+    border: 1px solid var(--linia);
+    padding: 1rem;
+}
+
+.naglowek {
+    display: flex;
+    flex-direction: column;
+    gap: 0.25rem;
+}
+
+.logo {
+    color: var(--tekst);
+    font-size: 2rem;
+    font-weight: bold;
+    letter-spacing: 0.15rem;
+    text-decoration: none;
+}
+
+.naglowek p {
+    margin: 0;
+    color: var(--tekst-szary);
+}
+
+.nawigacja {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.5rem 1.5rem;
+}
+
+.nawigacja a {
+    color: var(--tekst);
+    text-decoration: none;
+    padding: 0.25rem 0;
+}
+
+.nawigacja a:hover,
+.nawigacja a[aria-current="page"] {
+    color: var(--akcent);
+    text-decoration: underline;
+}
+
+.intro {
+    padding: 1.5rem;
+    background: var(--panel-jasny);
+}
+
+.nadtytul,
+.data {
+    color: var(--akcent);
+    font-size: 0.9rem;
+    font-weight: bold;
+    text-transform: uppercase;
+}
+
+h1 {
+    margin: 0 0 0.5rem;
+    font-size: 2rem;
+}
+
+h2 {
+    margin-top: 0;
+    font-size: 1.4rem;
+}
+
+h3 {
+    margin: 0;
+    font-size: 1.15rem;
+}
+
+p {
+    margin-top: 0;
+}
+
+.uklad-listy,
+.uklad-szczegol,
+.uklad-formularza {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 1rem;
+}
+
+.glowna,
+.panel-boczny {
+    min-width: 0;
+}
+
+.filtry {
+    margin-bottom: 1rem;
+}
+
+.filtry-pola {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 0.75rem;
+}
+
+.pole {
+    display: flex;
+    flex-direction: column;
+    gap: 0.3rem;
+    margin-bottom: 1rem;
+}
+
+label,
+.etykieta-grupy {
+    font-weight: bold;
+}
+
+input,
+select,
+textarea {
+    width: 100%;
+    padding: 0.7rem;
+    border: 1px solid var(--linia);
+    background: var(--tlo);
+    color: var(--tekst);
+    font: inherit;
+}
+
+input:disabled {
+    color: var(--tekst-szary);
+    background: var(--panel-jasny);
+    cursor: not-allowed;
+}
+
+textarea {
+    resize: vertical;
+}
+
+.przycisk {
+    display: inline-block;
+    padding: 0.7rem 1rem;
+    border: 1px solid var(--akcent);
+    background: var(--akcent);
+    color: #171717;
+    font: inherit;
+    font-weight: bold;
+    text-align: center;
+    text-decoration: none;
+    cursor: pointer;
+}
+
+.przycisk:hover {
+    background: var(--akcent-hover);
+}
+
+.karty {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 1rem;
+}
+
+.karta {
+    display: flex;
+    flex-direction: column;
+    gap: 0.7rem;
+    background: var(--panel-jasny);
+}
+
+.karta p {
+    margin-bottom: 0;
+}
+
+.karta h3 a {
+    color: var(--tekst);
+    text-decoration: none;
+}
+
+.karta h3 a:hover {
+    color: var(--akcent);
+    text-decoration: underline;
+}
+
+.dane {
+    display: grid;
+    grid-template-columns: auto 1fr;
+    gap: 0.25rem 0.75rem;
+    margin: 0;
+    padding-top: 0.75rem;
+    border-top: 1px solid var(--linia);
+    font-size: 0.9rem;
+}
+
+.dane dt {
+    color: var(--tekst-szary);
+}
+
+.dane dd {
+    margin: 0;
+    text-align: right;
+    font-weight: bold;
+}
+
+.status {
+    color: var(--akcent);
+    font-weight: bold;
+}
+
+.status-pelny {
+    color: var(--tekst-szary);
+}
+
+.link-dalej {
+    color: var(--akcent);
+    font-weight: bold;
+}
+
+.panel-boczny {
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+}
+
+.ramka ol {
+    padding-left: 1.4rem;
+}
+
+.ramka li {
+    margin-bottom: 0.5rem;
+}
+
+.ramka p:last-child {
+    margin-bottom: 0;
+}
+
+.ramka .przycisk {
+    margin-top: 0.5rem;
+}
+
+.szczegoly-dane {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 0.5rem;
+}
+
+.szczegoly-dane div {
+    padding: 0.7rem;
+    border: 1px solid var(--linia);
+    background: var(--panel-jasny);
+}
+
+.szczegoly-dane dt {
+    color: var(--tekst-szary);
+    font-size: 0.9rem;
+}
+
+.szczegoly-dane dd {
+    margin: 0;
+    font-weight: bold;
+}
+
+.sekcja {
+    margin-bottom: 1.5rem;
+}
+
+.sekcja p:last-child {
+    margin-bottom: 0;
+}
+
+.plan,
+.sekcja ol {
+    padding-left: 1.4rem;
+}
+
+.plan li,
+.sekcja li {
+    margin-bottom: 0.5rem;
+}
+
+.powrot {
+    margin-top: 1rem;
+}
+
+details {
+    padding: 0.6rem 0;
+    border-top: 1px solid var(--linia);
+}
+
+summary {
+    cursor: pointer;
+    font-weight: bold;
+}
+
+details p {
+    margin: 0.5rem 0 0;
+    color: var(--tekst-szary);
+}
+
+.formularz {
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+}
+
+fieldset {
+    min-width: 0;
+    padding: 1rem;
+    border: 1px solid var(--linia);
+}
+
+legend {
+    padding: 0 0.4rem;
+    font-weight: bold;
+}
+
+.opis-pola {
+    color: var(--tekst-szary);
+    font-size: 0.9rem;
+}
+
+.wybrana-sesja {
+    color: var(--akcent);
+}
+
+.opcja {
+    display: flex;
+    align-items: flex-start;
+    gap: 0.5rem;
+    margin-bottom: 0.6rem;
+}
+
+.opcja input {
+    width: auto;
+    margin-top: 0.3rem;
+}
+
+.opcja label {
+    font-weight: normal;
+}
+
+.opcja-wylaczona {
+    color: var(--tekst-szary);
+}
+
+.formularz-akcje {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 1rem;
+}
+
+.formularz-akcje a,
+.tresc a:not(.przycisk) {
+    color: var(--akcent);
+}
+
+.stopka {
+    color: var(--tekst-szary);
+    font-size: 0.9rem;
+}
+
+.stopka p {
+    margin: 0 0 0.25rem;
+}
+
+@media (min-width: 48rem) {
+    .naglowek {
+        flex-direction: row;
+        align-items: center;
+        justify-content: space-between;
+    }
+
+    .uklad-listy,
+    .uklad-szczegol,
+    .uklad-formularza {
+        grid-template-columns: minmax(0, 2fr) minmax(14rem, 1fr);
+        align-items: start;
+    }
+
+    .karty {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+    .filtry-pola {
+        grid-template-columns: 2fr 1fr auto;
+        align-items: end;
+    }
+
+    .filtry-pola .pole {
+        margin-bottom: 0;
+    }
+
+    .szczegoly-dane {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+    .formularz-akcje {
+        flex-direction: row;
+        align-items: center;
+    }
+}
