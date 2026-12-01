@@ -1,0 +1,38 @@
+[
+  {
+    "id": "spa",
+    "nazwa": "Spa 3h – liga wieczorna",
+    "czasWyscigu_min": 180,
+    "dlugoscToru_km": 7.004,
+    "pojemnoscBaku_l": 120,
+    "miejsca": 20,
+    "zajete": 16
+  },
+  {
+    "id": "nordschleife",
+    "nazwa": "Nocny Nordschleife",
+    "czasWyscigu_min": 60,
+    "dlugoscToru_km": 20.832,
+    "pojemnoscBaku_l": 100,
+    "miejsca": 16,
+    "zajete": 8
+  },
+  {
+    "id": "monza",
+    "nazwa": "Monza Sprint",
+    "czasWyscigu_min": 45,
+    "dlugoscToru_km": 5.793,
+    "pojemnoscBaku_l": 100,
+    "miejsca": 20,
+    "zajete": 20
+  },
+  {
+    "id": "oulton",
+    "nazwa": "Szkolenie: linia i hamowanie",
+    "czasWyscigu_min": 60,
+    "dlugoscToru_km": 4.307,
+    "pojemnoscBaku_l": 80,
+    "miejsca": 12,
+    "zajete": 5
+  }
+]

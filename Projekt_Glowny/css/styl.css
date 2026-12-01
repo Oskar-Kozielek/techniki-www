@@ -328,6 +328,35 @@ details p {
     color: var(--tekst-szary);
 }
 
+#kalk-plotno {
+    width: 100%;
+    border: 1px solid var(--linia);
+    background: var(--panel);
+}
+
+#kalk-plotno canvas {
+    display: block;
+    max-width: 100%;
+    touch-action: pan-y;
+}
+
+.kalk-przyciski {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.5rem;
+    margin-top: 0.75rem;
+}
+
+.kalk-przyciski .przycisk {
+    margin-top: 0;
+}
+
+#kalkulator-paliwa details {
+    margin-top: 0.75rem;
+    padding-bottom: 0;
+    border-top: none;
+}
+
 .formularz {
     display: flex;
     flex-direction: column;
@@ -403,10 +432,18 @@ legend {
     }
 
     .uklad-listy,
-    .uklad-szczegol,
     .uklad-formularza {
         grid-template-columns: minmax(0, 2fr) minmax(14rem, 1fr);
         align-items: start;
+    }
+
+    .uklad-szczegol {
+        grid-template-columns: minmax(0, 3fr) minmax(18rem, 2fr);
+        align-items: stretch;
+    }
+
+    .uklad-szczegol .panel-boczny .ramka:last-child {
+        flex: 1;
     }
 
     .karty {
