@@ -1,0 +1,36 @@
+
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+    <meta charset="utf-8">
+    <title>Biblioteczka klubu</title>
+</head>
+<body>
+    <h1>Biblioteczka klubu</h1>
+
+    <label>
+        Źródło danych
+        <select id="zrodlo">
+            <option value="dane.json">dane.json</option>
+            <option value="brak.json">brak.json</option>
+            <option value="zepsute.json">zepsute.json</option>
+        </select>
+    </label>
+
+    <p id="komunikat" aria-live="polite"></p>
+
+    <button id="ponow" type="button" hidden>
+        Spróbuj ponownie
+    </button>
+
+    <p id="licznik"></p>
+
+    <button id="odwroc" type="button">
+        Odwróć kolejność
+    </button>
+
+    <ul id="lista"></ul>
+
+    <script type="module" src="main.js"></script>
+</body>
+</html>
