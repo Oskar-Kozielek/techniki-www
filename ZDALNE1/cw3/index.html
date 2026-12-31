@@ -1,0 +1,34 @@
+<!doctype html>
+<html lang="pl">
+  <head>
+    <meta charset="utf-8" />
+    <title>Katalog</title>
+  </head>
+  <body>
+    <h1>Katalog</h1>
+
+    <form id="formularz" novalidate>
+      <label>
+        Nazwa
+        <input name="nazwa" type="text" />
+      </label>
+
+      <label>
+        Liczba graczy
+        <input name="gracze" type="number" />
+      </label>
+
+      <button type="submit">Dodaj</button>
+
+      <p id="blad" aria-live="polite"></p>
+    </form>
+
+    <p id="licznik"></p>
+
+    <button id="odwroc" type="button">Odwróć kolejność</button>
+
+    <ul id="lista"></ul>
+
+    <script src="app.js"></script>
+  </body>
+</html>
